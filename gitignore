@@ -1,0 +1,53 @@
+# -------------------
+# Fichiers systèmes
+# -------------------
+# Linux / Ubuntu
+*~
+*.swp
+*.swo
+.DS_Store
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -------------------
+# Fichiers de build / compilés
+# -------------------
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.class
+*.pyc
+__pycache__/
+build/
+dist/
+
+# -------------------
+# Environnement / IDE
+# -------------------
+# VSCode
+.vscode/
+# JetBrains (IntelliJ, PyCharm)
+.idea/
+
+# Python (si vous utilisez Python)
+env/
+venv/
+*.egg-info/
+pip-log.txt
+
+# Node.js (si applicable)
+node_modules/
+
+# Logs
+*.log
